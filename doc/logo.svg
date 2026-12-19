@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220" role="img" aria-labelledby="title description">
+  <title id="title">PS2 ISO Bench logo</title>
+  <description id="description">A blue optical disc and benchmark gauge beside the PS2 ISO Bench name</description>
+  <defs>
+    <linearGradient id="disc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#55b8ff"/>
+      <stop offset="0.48" stop-color="#1870c9"/>
+      <stop offset="1" stop-color="#0b2d78"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5dc2ff"/>
+      <stop offset="1" stop-color="#267ce8"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(18 18)">
+    <circle cx="92" cy="92" r="88" fill="#081b3b" stroke="#65c6ff" stroke-width="5"/>
+    <circle cx="92" cy="92" r="78" fill="url(#disc)" opacity="0.96"/>
+    <circle cx="92" cy="92" r="54" fill="none" stroke="#9edaff" stroke-width="2" opacity="0.65"/>
+    <circle cx="92" cy="92" r="38" fill="none" stroke="#bfe7ff" stroke-width="2" opacity="0.55"/>
+    <circle cx="92" cy="92" r="23" fill="#081b3b"/>
+    <circle cx="92" cy="92" r="12" fill="#d9f2ff"/>
+
+    <path d="M92 92 L31 45 A78 78 0 0 1 75 16 Z" fill="#fff" opacity="0.18"/>
+    <path d="M92 92 L151 39 A78 78 0 0 1 166 118 Z" fill="#fff" opacity="0.10"/>
+
+    <path d="M38 133 A70 70 0 0 1 146 133" fill="none" stroke="#d7efff" stroke-width="7" stroke-linecap="round"/>
+    <path d="M38 133 A70 70 0 0 1 146 133" fill="none" stroke="#62c7ff" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 10"/>
+    <path d="M92 134 L126 94" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="92" cy="134" r="8" fill="#fff"/>
+  </g>
+
+  <g transform="translate(222 42)">
+    <text x="0" y="66" fill="#0a2147" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="800" letter-spacing="-2">PS2 ISO</text>
+    <text x="0" y="126" fill="url(#blue)" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="800" letter-spacing="-2">BENCH</text>
+  </g>
+</svg>
