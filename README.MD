@@ -1,10 +1,10 @@
-#PS2 ISO Benchmark
+# PS2 ISO Benchmark
 
 Open source benchmark, targeted primarily at end users and also developers to provide comparable data of your actual read speeds and seek times when your PS2 console is loading files from ISO container (or actual disc).
 Share your results via saved benchmark logfiles.
 
 
-* Features: *
+ Features: 
  - Allows to aquire real-world data for comparing different storage / loader / compression combinations. 
  - Modes: direct file access (fileio layer), disc direct sector access via sceCdRead (cdvd module), streaming disc data via sceStRead (cdvd module)
  - Provides different testdata (random, zero, fmv, sound, textures)
@@ -12,13 +12,13 @@ Share your results via saved benchmark logfiles.
  - IOP RAM and PROC load during benchmark
  - List IOP modules currently loaded when running the benchmark
 
-# Screenshot
+## Screenshot
 
 ![Local Image](./doc/screenshot_0.2.5.png "PS2 ISO Bench Screenshot") 
 
  
 
-# Usage: 
+## Usage: 
 
 ISO file can be built from source or simply obtained with the provided pre-built ISO (releases).
 Apply ISO compression with third party tools e.g. ziso.py, if you want.
@@ -34,7 +34,7 @@ Log with results can be saved to a FAT32/EXFAT USB drive that is attached to the
 Benchmarking your actual disc drive may cause wear or damage it. Do this at your own risk.
 
  
-# Built from source: 
+## Built from source: 
 Application is built with PS2SDK v.2.0. Setup the PS2DEV environment first. 
 A makefile is provided, that will compile the ee and iop code, as well as build the ISO image (will appear in the artifacts folder).
 
@@ -42,51 +42,45 @@ A makefile is provided, that will compile the ee and iop code, as well as build 
 
 
 
-# License
-
-/*
- * PS2 ISO Benchmark — PS2 application to benchmark ISO and disc drive read speeds
- * Copyright (c) 2026 HakuPS2
- *
- *
- * SPDX-License-Identifier: AFL-3.0
- * Licensed under the Academic Free License version 3.0
- * Review LICENSE file for further details.
- *
- */
+## License
 
 
-# Credits
+  PS2 ISO Benchmark — PS2 application to benchmark ISO and disc drive read speeds
+  Copyright (c) 2026 HakuPS2
+  SPDX-License-Identifier: AFL-3.0
+  Licensed under the Academic Free License version 3.0
+  Review LICENSE file for further details.
 
 
-/*
- *
- * Credits:
- * Development, Testing:
- *      HakuPS2, Anakin94
- *      AI was used for animation development and troubleshooting errors
- *
- * Built with PS2SDK v2.0.0 from ps2dev/ps2dev
- *      Licenced under Academic Free License version 2.0
- *
- * Built with gsKit from ps2dev/gsKit
- *      Licenced under Academic Free License version 2.0
- *            
- * Adapted Code from
- * 	ps2homebrew/OSD-Initialization-Libraries
- *      Licenced under GPL-3.0
- *  	Adapted functions: ReadModelName, sceCdRM
- *		
- *	ps2homebrew/Open-PS2-Loader,
- *      Licensed under the Academic Free License version 3.0
- *
- *		Adapted code from opl-tester-iso v0.5
- *		Adapted function to list iop modules
- *		Adapted cdvd streaming and file access code
- *
- *	israpps/wLaunchELF_ISR  forked from wLaunchELF
- *      Licensed under the Academic Free License  v. 2.0
- *		adapted code to shutdown resources safely
- *
- *
- */
+
+## Credits
+
+
+Credits:
+Development, Testing:
+   HakuPS2, Anakin94
+   AI was used for animation development and troubleshooting errors
+
+Built with PS2SDK v2.0.0 from ps2dev/ps2dev
+   Licenced under Academic Free License version 2.0
+
+Built with gsKit from ps2dev/gsKit
+   Licenced under Academic Free License version 2.0
+         
+Adapted Code from
+ps2homebrew/OSD-Initialization-Libraries
+   Licenced under GPL-3.0
+Adapted functions: ReadModelName, sceCdRM
+	
+ps2homebrew/Open-PS2-Loader,
+   Licensed under the Academic Free License version 3.0
+
+	Adapted code from opl-tester-iso v0.5
+	Adapted function to list iop modules
+	Adapted cdvd streaming and file access code
+
+israpps/wLaunchELF_ISR  forked from wLaunchELF
+   Licensed under the Academic Free License  v. 2.0
+	adapted code to shutdown resources safely
+
+ 
