@@ -7,6 +7,9 @@ DISC_ROOT="iso_root"
 ARTIFACTS_DIR="artifacts"
 PREPARED_DATA="benchmark_data"
 
+mkdir -p "$DISC_ROOT/"
+mkdir -p "$ARTIFACTS_DIR/"
+
 cp -uv LICENSE "$DISC_ROOT/"
   
 cp -uv PS2ISOBENCH.ELF "$DISC_ROOT/BOOT.ELF"
