@@ -1,85 +1,89 @@
-# PS2 ISO Benchmark
+<div align="center">
+  <img src="./doc/logo.svg" alt="PS2 ISO Bench" width="720">
 
-Open source benchmark, targeted primarily at end users and also developers to provide comparable data of your actual read speeds and seek times when your PS2 console is loading files from ISO container (or actual disc).
-Share your results via saved benchmark logfiles.
+  <p><strong>Measure real-world PS2 ISO and disc read performance.</strong></p>
+</div>
 
+An open-source benchmark for comparing storage, loader, compression, and disc
+configurations. It records read speeds and seek times while loading test data
+from an ISO container or an actual disc.
 
- Features: 
- - Allows to aquire real-world data for comparing different storage / loader / compression combinations. 
- - Modes: direct file access (fileio layer), disc direct sector access via sceCdRead (cdvd module), streaming disc data via sceCdStRead (cdvd module)
- - Provides different testdata (random, zero, fmv, sound, textures)
- - Able to save the logfile to USB (FAT32, exFAT)
- - Monitors IOP RAM and PROC load during benchmark
- - Lists IOP modules currently loaded when running the benchmark
+## Features
+
+- Benchmarks ISO containers and physical discs
+- Supports file I/O, direct CD/DVD sector reads, and CD/DVD streaming
+- Includes random, zero, FMV, sound, and texture test data
+- Measures IOP RAM usage and processor load
+- Lists currently loaded IOP modules
+- Saves results to FAT32 or exFAT USB storage
 
 ## Screenshot
 
-![Local Image](./doc/screenshot_0.2.5.png "PS2 ISO Bench Screenshot") 
+<p align="center">
+  <img src="./doc/screenshot_0.2.5.png" alt="PS2 ISO Bench screenshot" width="720">
+</p>
 
- 
+## Usage
 
-## Usage: 
+1. Use a pre-built ISO from the Releases page or build one from source.
+2. Optionally compress the ISO with a third-party tool such as `ziso.py`.
+3. Boot the ISO through a loader or storage device, or burn it to a disc if
+   your console supports homebrew discs.
+4. Follow the on-screen instructions to choose a benchmark mode and test data.
+5. Attach a FAT32 or exFAT USB drive to save the benchmark log.
 
-ISO file can be built from source or simply obtained with the provided pre-built ISO (releases).
-Apply ISO compression with third party tools e.g. ziso.py, if you want.
-Load the ISO in any way / from any storage you want or burn an actual disc and boot it (yet untested) (this requires your console to support booting homebrew discs).
+> [!WARNING]
+> Benchmarking a physical disc drive may cause wear or damage. Proceed at your
+> own risk.
 
-Follow on screen instructions to perform benchmark.
-Log with results can be saved to a FAT32/EXFAT USB drive that is attached to the console.
+## Building from Source
 
+PS2 ISO Benchmark requires **PS2SDK v2.0** and a configured `PS2DEV`
+environment.
 
+```sh
+# Build the EE and IOP programs, prepare the disc root, and create the ISO
+make
+```
 
-*! Warning: !*
+The resulting ISO is written to `artifacts/`.
 
-Benchmarking your actual disc drive may cause wear or damage it. Do this at your own risk.
+To clean the generated executable and object files:
 
- 
-## Built from source: 
-Application is built with PS2SDK v.2.0. Setup the PS2DEV environment first. 
-A makefile is provided, that will compile the ee and iop code, as well as build the ISO image (will appear in the artifacts folder).
-
-
-
-
+```sh
+make clean
+```
 
 ## License
 
+Copyright (c) 2026 HakuPS2
 
-  PS2 ISO Benchmark — PS2 application to benchmark ISO and disc drive read speeds  
-  Copyright (c) 2026 HakuPS2  
-  SPDX-License-Identifier: AFL-3.0  
-  Licensed under the Academic Free License version 3.0  
-  Review LICENSE file for further details.  
+PS2 ISO Benchmark is licensed under the **Academic Free License 3.0**
+(SPDX: `AFL-3.0`). See [LICENSE](./LICENSE) for details.
 
+## Credits
 
+**Development and testing**
 
-## Credits 
+- HakuPS2
+- Anakin94
+- AI-assisted animation development and troubleshooting
 
-Development, Testing:  
-   HakuPS2, Anakin94  
-   AI was used for animation development and troubleshooting errors  
+**Built with**
 
-Built with PS2SDK v2.0.0 from ps2dev/ps2dev  
-   Licenced under Academic Free License version 2.0  
+- [PS2SDK](https://github.com/ps2dev/ps2dev) v2.0.0 - Academic Free License 2.0
+- [gsKit](https://github.com/ps2dev/gsKit) - Academic Free License 2.0
 
-Built with gsKit from ps2dev/gsKit  
-   Licenced under Academic Free License version 2.0  
-         
-Adapted Code from:  
+**Adapted code**
 
-
-ps2homebrew/OSD-Initialization-Libraries  
-   Licenced under GPL-3.0  
-	Adapted functions: ReadModelName, sceCdRM  
-	
-ps2homebrew/Open-PS2-Loader,  
-   Licensed under the Academic Free License version 3.0  
-	Adapted code from opl-tester-iso v0.5  
-	Adapted function to list iop modules  
-	Adapted cdvd streaming and file access code  
-
-israpps/wLaunchELF_ISR  forked from wLaunchELF  
-   Licensed under the Academic Free License  v. 2.0  
-	adapted code to shutdown resources safely  
-
- 
+- [OSD Initialization Libraries](https://github.com/ps2homebrew/OSD-Initialization-Libraries)
+  - GPL-3.0
+  - Functions: `ReadModelName`, `sceCdRM`
+- [Open PS2 Loader](https://github.com/ps2homebrew/Open-PS2-Loader)
+  - Academic Free License 3.0
+  - Source: `opl-tester-iso` v0.5
+  - IOP module listing
+  - CD/DVD streaming and file-access code
+- [wLaunchELF ISR](https://github.com/israpps/wLaunchELF_ISR), forked from wLaunchELF
+  - Academic Free License 2.0
+  - Safe resource shutdown code
