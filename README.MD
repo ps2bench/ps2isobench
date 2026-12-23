@@ -4,7 +4,7 @@
   <p><strong>Measure real-world PS2 ISO and disc read performance.</strong></p>
 </div>
 
-An open-source benchmark for comparing storage, loader, compression, and disc
+An open-source speed test benchmark for comparing storage, loader, compression, and disc
 configurations. It records read speeds and seek times while loading test data
 from an ISO container or an actual disc.
 
